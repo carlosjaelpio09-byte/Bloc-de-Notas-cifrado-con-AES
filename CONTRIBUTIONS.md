@@ -4,7 +4,7 @@
 
 ### Integrantes
 
-1. Sarahí Esmeralda Fermán Ataxca
+1. Sarahi Esmeralda Fermán Ataxca
 2. Maria Grisel Caixba Herrera
 3. Carlos Jael Pio Comi
 
