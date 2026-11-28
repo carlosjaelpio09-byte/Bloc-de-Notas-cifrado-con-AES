@@ -4,7 +4,7 @@
 
 ### Integrantes
 - Sarahí Esmeralda Fermán Ataxca
-- María Grisel Caixba Herrera
+- Maria Grisel Caixba Herrera
 - Carlos Jael Pio Comi
 
 ## Registro de uso de inteligencia artificial
