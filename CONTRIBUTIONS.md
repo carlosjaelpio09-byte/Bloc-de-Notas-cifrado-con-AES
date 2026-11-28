@@ -5,7 +5,7 @@
 ### Integrantes
 
 1. Sarahí Esmeralda Fermán Ataxca
-2. María Grisel Caixba Herrera
+2. Maria Grisel Caixba Herrera
 3. Carlos Jael Pio Comi
 
 ## Distribución de actividades
