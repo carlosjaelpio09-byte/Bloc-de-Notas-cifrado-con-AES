@@ -1,1 +1,27 @@
+# Archivos compilados de Java
+*.class
 
+# Archivos ejecutables y paquetes generados
+*.jar
+
+# Carpetas de compilación
+build/
+dist/
+out/
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Configuración privada de IDE
+.idea/
+.vscode/
+nbproject/private/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Copias de seguridad
+*.bak
+*.old
