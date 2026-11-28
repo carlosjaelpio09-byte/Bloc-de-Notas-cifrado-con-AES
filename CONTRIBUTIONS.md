@@ -30,4 +30,4 @@
 
 Los integrantes colaboraron en el desarrollo del proyecto, compartiendo ideas, revisando los avances y verificando el cumplimiento de los requisitos establecidos por el docente.
 
-**Nota:** La distribución de actividades debe ajustarse a las tareas que realmente realizó cada integrante.
+
