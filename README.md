@@ -68,20 +68,6 @@ El procedimiento es el siguiente:
 
 Para recuperar el documento, el usuario debe ingresar la contraseña correcta.
 
-**Importante:** Base64 únicamente representa los datos en texto; la protección de la información la realiza AES-GCM.
-
-## Estructura del proyecto
-
-```text
-BlocNotasAES/
-│
-├── BlocNotasAES.java
-├── README.md
-├── CONTRIBUTIONS.md
-├── IA_BITACORA.md
-└── .gitignore
-```
-
 ## Requisitos para ejecutar el programa
 
 - Tener instalado Java JDK 8 o superior.
