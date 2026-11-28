@@ -3,7 +3,7 @@
 ## Proyecto: Bloc de Notas Cifrado con AES
 
 ### Integrantes
-- Sarahí Esmeralda Fermán Ataxca
+- Sarahi Esmeralda Fermán Ataxca
 - Maria Grisel Caixba Herrera
 - Carlos Jael Pio Comi
 
