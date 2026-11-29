@@ -12,8 +12,8 @@ Desarrollar un programa de escritorio similar al Bloc de notas de Windows que pe
 
 ## Integrantes del equipo
 
-- Sarahí Esmeralda Fermán Ataxca
-- María Grisel Caixba Herrera
+- Sarahi Esmeralda Fermán Ataxca
+- Maria Grisel Caixba Herrera
 - Carlos Jael Pio Comi
 
 ## Tecnologías utilizadas
